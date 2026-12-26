@@ -57,4 +57,5 @@ At any time, you can click the ABORT button to halt the simulation gracefully�
 ### ⚠️ Legal Notice
 This project is only for learning and practice. Do not use it on real systems without permission—that is illegal and wrong. You are fully responsible for how you use this software
 
-If there is any problem or error let me know :3
+If there is any problem or error let me know 
+# OUTDATED — Nicht mehr aktuell (Stand: 26.09.2026)
